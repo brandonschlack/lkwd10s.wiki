@@ -1,7 +1,7 @@
 # Sitemap
 
 
-# Mockups
+# Wireframes
 ## Home
 
 
