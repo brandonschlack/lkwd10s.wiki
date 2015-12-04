@@ -1,4 +1,5 @@
 * [[Project Charter|Project-Charter]]
+  * [[Goals and Objectives|Project-Charter]]
 * [[Data Gathering|Data-Gathering]]
 * [[Information Architecture|Information-Architecture]]
 * [[Development Work Plan|Development-Work-Plan]]
