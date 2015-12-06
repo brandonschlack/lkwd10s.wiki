@@ -15,5 +15,29 @@ The utilities I will be using to build the website include Sublime Text for code
 # Testing Plan
 
 ## Quality Assurance
+### Operating Systems
+* Mac OS X
+* Windows 7 & Windows 10
+* iOS 9
+* Android 4.4, 5.1, & 6.0
+
+### Browsers
+* Apple Safari (both Desktop and Mobile versions)
+* Google Chrome (both Desktop and Mobile versions)
+* Mozilla Firefox
+* Microsoft Internet Explorer 9 & 12
+* Microsoft Edge
+
+### Devices
+* iMac
+* MacBook Pro
+* Dell Windows Laptop
+* iPhone 5
+* iPhone 6 Plus
+* iPad Air
+* Samsung Galaxy Note 4
+* Moto X Pure Edition
+* Nexus 5
+* Nexus 9
 
 ## Usability Questions
