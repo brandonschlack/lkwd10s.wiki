@@ -1,5 +1,5 @@
 # Sitemap
-[[Sitemap|images/sitemap.png]]
+[[images/sitemap.png]]
 
 # Wireframes
 ## Home
