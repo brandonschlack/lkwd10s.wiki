@@ -14,4 +14,6 @@ Text
 * Launch 1.0 Final  (January 27, 2016)
 
 # Limits and Assumptions
-Text
+* The client will be responsible for managing content after January 27, 2016.
+* After January 27, 2016, I will no longer be responsible for maintenance of the project.
+* Any work occurring after will not be provided unless I am commissioned by the client for the desired work.
