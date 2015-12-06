@@ -16,6 +16,5 @@
 * [[Technical Specification|Technical-Specification]]
   * [[Hosting Plan|Technical-Specification#hosting-plan]]
   * [[Domain Name|Technical-Specification#domain-name]]
-  * [[Development Platforms|Technical-Specification#development-platforms]]
   * [[Tools and Frameworks|Technical-Specification#tools-and-frameworks]]
   * [[Testing Plan|Technical-Specification#testing-plan]]
